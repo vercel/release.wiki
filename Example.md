@@ -19,6 +19,8 @@ git tag <version-number>
 git push --tags
 ```
 
+_You can also use [`npm version`](https://docs.npmjs.com/cli/version) to bump the version and then run `git push --tags`._
+
 Now you're good to run this command (which will create a [GitHub Release](https://help.github.com/articles/creating-releases/) for you):
 
 ```bash
