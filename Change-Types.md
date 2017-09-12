@@ -13,3 +13,7 @@ If you want to automate this even further, specify the change type of your commi
 > Error logging works now (patch)
 
 Assuming that you've defined it for a certain commit, the package won't ask you to set a type for it manually. This will make the process of creating a release much faster.
+
+To pre-define that a commit should be excluded from the list, you can use this keyword:
+
+> This is a commit message (ignore)
